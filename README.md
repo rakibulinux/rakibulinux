@@ -1,5 +1,5 @@
-<a href="https://github.com/rakibulinux/rakibulinux/">
-  <img src="https://i.ibb.co/xXfM6VZ/Rakibulinux-Linked-In-Banner.png" alt="Rakibulinux Banner" width="100%" />
+<a href="https://www.rakibulinux.com">
+  <img src="banner.png" alt="I build any software, from idea to launch and support. rakibulinux.com" width="100%" />
 </a>
 
 <h1 align="center">Hi 👋, I'm MD Rakibul Islam Rakib</h1>
@@ -26,7 +26,7 @@ I specialize in:
 - DevOps & cloud infrastructure (Docker, Kubernetes, AWS)
 - Linux server management & security
 
-💡 I build **end-to-end systems** — from UI → backend → deployment → scaling.
+💡 I build software from scratch and stay with it from start to finish: planning, design, development, deployment and support.
 
 ---
 
@@ -178,7 +178,7 @@ N --> O[Kubernetes Cluster]
 
 O --> P[Cloud Provider AWS DO]
 ```
-### ✔️ 2. Real-Time Chat System (Fixed)
+### ✔️ 2. Real-Time Chat System
 ```mermaid
 graph TD
 
@@ -200,7 +200,7 @@ H --> E
 E --> A
 ```
 
-### ✔️ 3. API + Cache (Safe Version)
+### ✔️ 3. API + Cache
 
 ```mermaid
 graph TD
@@ -223,7 +223,6 @@ G --> D
 ## 📊 GitHub Insights
 
 <p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api?username=rakibulinux&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=rakibulinux&theme=tokyonight&hide_border=true" />
 </p>
 
